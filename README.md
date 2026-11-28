@@ -6,7 +6,7 @@ Document Workflow brings lightweight document management directly into OpenCloud
 
 **Support:** [Buy me a coffee](https://buymeacoffee.com/phillip9933) · [GitHub Sponsors](https://github.com/sponsors/phillip9933)
 
-**1.0.1.** Targets OpenCloud 9 and Web SDK 8.2.1. It is an independent community app, not an official OpenCloud product.
+**1.0.2 candidate.** Targets OpenCloud 9 and Web SDK 8.2.1. It is an independent community app, not an official OpenCloud product.
 
 ## Features
 
