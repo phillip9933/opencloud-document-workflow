@@ -10671,14 +10671,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/pdfjs-dist@6.4.299",
+      "bom-ref": "pkg:npm/pdfjs-dist@6.5.438",
       "name": "pdfjs-dist",
-      "version": "6.4.299",
-      "purl": "pkg:npm/pdfjs-dist@6.4.299",
+      "version": "6.5.438",
+      "purl": "pkg:npm/pdfjs-dist@6.5.438",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8103b756525a79ec119558e9796062228290acfd5178a6b7fc93e6979511f604"
+          "content": "bf96384ed16c41f33b30f8d7461c3da61c971c17438b6f81e95a225af794db45"
         }
       ],
       "properties": [
