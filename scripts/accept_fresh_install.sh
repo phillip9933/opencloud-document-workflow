@@ -120,6 +120,7 @@ docker exec -i "$project-companion-1" node --input-type=module > "$run/restore.j
 import assert from 'node:assert/strict';import{DatabaseSync}from'node:sqlite';
 import{BackupManager,restoreSnapshot}from'/app/companion/backups.mjs';
 const d=new DatabaseSync('/state/workflow.sqlite3');
+d.exec('PRAGMA busy_timeout=5000');
 d.prepare('insert into metadata values(?,?,?,?,?)').run('synthetic-acceptance','synthetic-resource',1,JSON.stringify({reference:'SYN-RESTORE-0200'}),new Date().toISOString());d.close();
 const manager=new BackupManager({database:'/state/workflow.sqlite3',directory:'/backups/acceptance'});
 try{const snapshot=await manager.tick({force:true});assert.ok(snapshot);const receipt=await restoreSnapshot(snapshot.directory,'/tmp/acceptance-restore/workflow.sqlite3');assert.equal(receipt.networkRequests,0);assert.equal(receipt.ingestionPaused,true);const restored=new DatabaseSync('/tmp/acceptance-restore/workflow.sqlite3',{readOnly:true});assert.equal(JSON.parse(restored.prepare('select fields from metadata where resource=?').get('synthetic-resource').fields).reference,'SYN-RESTORE-0200');restored.close();console.log(JSON.stringify({snapshotVerified:true,syntheticFieldsRestored:true,ingestionPaused:true,networkRequests:0}));}finally{await manager.stop()}
