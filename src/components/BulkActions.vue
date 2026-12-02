@@ -281,8 +281,7 @@ function fileSelected() {
     <div class="bulk-toolbar">
       <span v-if="documents.length && !hideEdit">{{
         t('{count} selected', { count: documents.length })
-      }}</span
-      ><template v-if="documents.length && !prepared && !filing"
+      }}</span><template v-if="documents.length && !prepared && !filing"
         ><button
           v-if="prepare && documents.some((doc) => /\.pdf$/i.test(doc.path))"
           class="button"
@@ -352,8 +351,9 @@ function fileSelected() {
         <span v-for="tag in item.plan.addTags" :key="tag" class="tag">{{ tag }}</span>
       </article>
       <button class="button primary" :disabled="busy" @click="fileSelected">
-        {{ t('Accept selected') }}</button
-      ><button class="button subtle" @click="filing = null">{{ t('Cancel') }}</button>
+        {{ t('Accept selected') }}</button><button class="button subtle" @click="filing = null">
+        {{ t('Cancel') }}
+      </button>
     </section>
     <p v-if="error" class="error" role="alert">{{ t(error) }}</p>
     <details v-if="result">

@@ -86,8 +86,7 @@ const savedTags = computed(() =>
     <div class="metadata-edit-grid">
       <section>
         <div v-for="field in data.schema.fields" :key="field.id" class="metadata-field">
-          <label :for="`field-${field.id}`">{{ field.label }}</label
-          ><select
+          <label :for="`field-${field.id}`">{{ field.label }}</label><select
             v-if="field.type === 'choice'"
             :id="`field-${field.id}`"
             :value="values[field.id]"
@@ -137,8 +136,7 @@ const savedTags = computed(() =>
         <div class="tag-list">
           <span v-for="tag in data.source.tags" :key="tag" class="tag">{{ tag }}</span>
         </div>
-        <label for="extra-tags">{{ t('Tags to add') }}</label
-        ><TagPicker
+        <label for="extra-tags">{{ t('Tags to add') }}</label><TagPicker
           id="extra-tags"
           :model-value="tags"
           @update:model-value="emit('update:tags', $event)"
@@ -167,8 +165,12 @@ const savedTags = computed(() =>
     </div>
     <footer class="metadata-actions">
       <button class="button primary" :disabled="saveDisabled" type="submit">
-        {{ t('Save') }}</button
-      ><button type="button" class="button subtle" :disabled="busy" @click="emit('cancel')">
+        {{ t('Save') }}</button><button
+        type="button"
+        class="button subtle"
+        :disabled="busy"
+        @click="emit('cancel')"
+      >
         {{ t('Cancel') }}</button
       ><button
         v-if="saveNeedsCheck"

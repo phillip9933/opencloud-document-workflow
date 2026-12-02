@@ -78,8 +78,7 @@ const {
           class="button subtle"
           to="/document-workflow/inbox"
           :aria-label="t('Back to inbox')"
-          >{{ t('Inbox') }}</RouterLink
-        ><button
+          >{{ t('Inbox') }}</RouterLink><button
           class="icon-button"
           :disabled="!navigation.canPrevious.value"
           :aria-label="t('Previous document')"
@@ -121,8 +120,7 @@ const {
       <h1 :title="documentPath?.split('/').pop()">
         {{ documentPath?.split('/').pop() || t('Document') }}
       </h1>
-      <span v-if="job?.decision === 'done'" class="pill">{{ t('Filed') }}</span
-      ><button
+      <span v-if="job?.decision === 'done'" class="pill">{{ t('Filed') }}</span><button
         v-if="
           active &&
           job &&

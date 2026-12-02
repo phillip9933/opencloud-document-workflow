@@ -126,8 +126,7 @@ function remove(value: string) {
           :disabled="disabled"
           @click="add(tag)"
         >
-          {{ tag }}</button
-        ><button
+          {{ tag }}</button><button
           v-if="canCreate"
           type="button"
           class="button"

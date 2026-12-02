@@ -235,8 +235,7 @@ state()
       :disabled="busy || checking || disabled"
       @click="open"
     >
-      {{ t(checking ? 'Checking Trash…' : 'Check Trash status') }}</button
-    ><button
+      {{ t(checking ? 'Checking Trash…' : 'Check Trash status') }}</button><button
       v-else
       :class="label ? 'button' : 'icon-button'"
       :disabled="busy || disabled"
@@ -244,8 +243,7 @@ state()
       :title="label ? undefined : t('Move to OpenCloud Trash')"
       @click="open"
     >
-      <span v-if="label">{{ t(label) }}</span
-      ><svg
+      <span v-if="label">{{ t(label) }}</span><svg
         v-else
         viewBox="0 0 24 24"
         width="17"
@@ -273,8 +271,12 @@ state()
       <p v-if="error" role="alert" class="error">{{ t(error) }}</p>
       <footer>
         <button v-if="uncertain" class="button" :disabled="busy || checking" @click="verify">
-          {{ t(checking ? 'Checking Trash…' : 'Check Trash status') }}</button
-        ><button v-else class="button danger" :disabled="busy || disabled" @click="submit(false)">
+          {{ t(checking ? 'Checking Trash…' : 'Check Trash status') }}</button><button
+          v-else
+          class="button danger"
+          :disabled="busy || disabled"
+          @click="submit(false)"
+        >
           {{ t(busy ? 'Moving…' : 'Move to Trash') }}</button
         ><button class="button subtle" autofocus :disabled="busy" @click="close">
           {{ t('Cancel') }}

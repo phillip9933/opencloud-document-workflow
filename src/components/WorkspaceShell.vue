@@ -71,8 +71,8 @@ provide(workspaceKey, store)
         <RouterLink to="/document-workflow/settings">{{ t('Settings') }}</RouterLink>
       </nav>
       <footer class="sidebar-footer">
-        <span v-if="store.connection.value?.mode === 'demo'">{{ t('Demo') }}</span
-        ><span class="app-version"
+        <span v-if="store.connection.value?.mode === 'demo'">{{ t('Demo') }}</span><span
+          class="app-version"
           >v{{ appVersion
           }}<template v-if="releaseChannel === 'beta'"> · {{ t('Beta') }}</template></span
         >

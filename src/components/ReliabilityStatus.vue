@@ -175,8 +175,9 @@ function cancelConnection() {
         href="/account/extension?extension-id=com.github.opencloud-eu.web.runtime.preferences-panels.app-tokens"
         target="_blank"
         rel="noopener"
-        >{{ t('Open App Tokens') }}</a
-      ><label for="background-username">{{ t('Account name or ID') }}</label
+        >{{ t('Open App Tokens') }}</a><label for="background-username">{{
+        t('Account name or ID')
+      }}</label
       ><input
         id="background-username"
         v-model="username"
@@ -194,8 +195,12 @@ function cancelConnection() {
       />
       <div class="settings-footer">
         <button class="button primary" :disabled="busy || !appToken.trim()">
-          {{ t('Connect') }}</button
-        ><button type="button" class="button subtle" :disabled="busy" @click="cancelConnection">
+          {{ t('Connect') }}</button><button
+          type="button"
+          class="button subtle"
+          :disabled="busy"
+          @click="cancelConnection"
+        >
           {{ t('Cancel') }}
         </button>
       </div>

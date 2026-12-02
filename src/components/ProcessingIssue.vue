@@ -13,18 +13,22 @@ const { t } = useLocale()
     <p>{{ t(issue.nextStep) }}</p>
     <div class="issue-actions">
       <button v-if="issue.retryable" class="button" :disabled="busy" @click="$emit('retry')">
-        {{ t('Retry processing') }}</button
-      ><RouterLink v-if="issue.settings" class="button subtle" :to="issue.settings">{{
-        t(
-          issue.settings.endsWith('folders')
-            ? 'Folder settings'
-            : issue.settings.endsWith('activity')
-              ? 'Activity'
-              : issue.settings.endsWith('inbox')
-                ? 'Inbox'
-                : 'Processing settings'
-        )
-      }}</RouterLink>
+        {{ t('Retry processing') }}</button><RouterLink
+        v-if="issue.settings"
+        class="button subtle"
+        :to="issue.settings"
+        >{{
+          t(
+            issue.settings.endsWith('folders')
+              ? 'Folder settings'
+              : issue.settings.endsWith('activity')
+                ? 'Activity'
+                : issue.settings.endsWith('inbox')
+                  ? 'Inbox'
+                  : 'Processing settings'
+          )
+        }}</RouterLink
+      >
     </div>
   </section>
 </template>

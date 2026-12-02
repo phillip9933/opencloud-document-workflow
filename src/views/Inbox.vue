@@ -149,8 +149,7 @@ onBeforeUnmount(() => clearInterval(timer))
         :disabled="busy || checking || !store.intakeEnabled.value || store.intakePaused.value"
         @click="checkNow"
       >
-        {{ t(checking ? 'Checking…' : 'Check now') }}</button
-      ><button
+        {{ t(checking ? 'Checking…' : 'Check now') }}</button><button
         v-if="store.connection.value?.mode === 'demo'"
         class="button"
         @click="

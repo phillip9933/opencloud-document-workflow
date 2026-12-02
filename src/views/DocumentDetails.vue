@@ -71,8 +71,7 @@ const {
           class="button subtle"
           to="/document-workflow/inbox"
           :aria-label="t('Back to inbox')"
-          >{{ t('Inbox') }}</RouterLink
-        ><button
+          >{{ t('Inbox') }}</RouterLink><button
           class="icon-button"
           :disabled="!navigation.canPrevious.value"
           :aria-label="t('Previous document')"
@@ -106,8 +105,7 @@ const {
               ? 'Verify Trash outcome'
               : 'Move to OpenCloud Trash'
           )
-        }}</button
-      ><button
+        }}</button><button
         v-else-if="data && /\.pdf$/i.test(data.source.path)"
         class="button primary"
         :disabled="
@@ -165,8 +163,7 @@ const {
         "
         @click="prepare"
       >
-        {{ t(busy ? 'Reprocessing…' : 'Reprocess') }}</button
-      ><DocumentTrashButton
+        {{ t(busy ? 'Reprocessing…' : 'Reprocess') }}</button><DocumentTrashButton
         v-if="canTrash"
         :path="data?.source.path || String(detailRoute.query.path || '')"
         :document-space="

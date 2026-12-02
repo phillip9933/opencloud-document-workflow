@@ -87,8 +87,7 @@ const tagMethod = computed({
 <template>
   <section class="panel automation-panel">
     <h2>{{ t('Document processing') }}</h2>
-    <label for="processing-mode">{{ t('Processing mode') }}</label
-    ><select
+    <label for="processing-mode">{{ t('Processing mode') }}</label><select
       id="processing-mode"
       :value="processingPreset"
       @change="chooseProcessing(($event.target as HTMLSelectElement).value)"
@@ -107,8 +106,10 @@ const tagMethod = computed({
     </p>
     <div class="advanced-settings">
       <div class="setting-row">
-        <label for="ai-processing">{{ t('AI processing') }}</label
-        ><span v-if="processingPreset === 'automatic'" class="processing-state">{{ t('On') }}</span
+        <label for="ai-processing">{{ t('AI processing') }}</label><span
+          v-if="processingPreset === 'automatic'"
+          class="processing-state"
+          >{{ t('On') }}</span
         ><select
           v-else
           id="ai-processing"
@@ -179,8 +180,11 @@ const tagMethod = computed({
         }}
       </p>
       <div class="setting-row">
-        <label for="tag-discovery">{{ t('Tag selection') }}</label
-        ><select id="tag-discovery" v-model="tagMethod" aria-describedby="tag-discovery-help">
+        <label for="tag-discovery">{{ t('Tag selection') }}</label><select
+          id="tag-discovery"
+          v-model="tagMethod"
+          aria-describedby="tag-discovery-help"
+        >
           <option v-if="processingPreset === 'review'" value="disabled">{{ t('Off') }}</option>
           <option value="off">{{ t('Matching rules only') }}</option>
           <option v-if="aiEnabled" value="existing">

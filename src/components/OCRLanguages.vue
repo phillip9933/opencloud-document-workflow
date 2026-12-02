@@ -135,8 +135,7 @@ onBeforeUnmount(() => {
     >
     <div class="settings-footer">
       <button class="button primary" :disabled="busy || !dirty" @click="save">
-        {{ t('Save languages') }}</button
-      ><button
+        {{ t('Save languages') }}</button><button
         class="button subtle manage-languages"
         :disabled="busy"
         :aria-expanded="managing"
@@ -174,8 +173,8 @@ onBeforeUnmount(() => {
         </p>
         <div class="pack-list">
           <div v-for="pack in packs" :key="pack.code" class="pack-row">
-            <span>{{ name(pack.code) }}</span
-            ><small>{{ (pack.bytes / 1048576).toFixed(1) }} MB</small
+            <span>{{ name(pack.code) }}</span><small
+              >{{ (pack.bytes / 1048576).toFixed(1) }} MB</small
             ><button
               class="button"
               :disabled="busy || catalog.installation.state === 'installing'"

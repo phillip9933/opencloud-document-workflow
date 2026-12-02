@@ -214,8 +214,7 @@ async function save() {
       @keydown.home.prevent="switchTab('fields', true)"
       @keydown.end.prevent="switchTab('tags', true)"
     >
-      {{ t('Fields') }}</button
-    ><button
+      {{ t('Fields') }}</button><button
       id="metadata-tags-tab"
       ref="tagTab"
       type="button"
@@ -330,8 +329,13 @@ async function save() {
       }}
     </p>
     <footer>
-      <button type="button" class="button danger" @click="confirmRemoval">{{ t('Remove') }}</button
-      ><button type="button" class="button subtle" autofocus @click="cancelRemoval">
+      <button type="button" class="button danger" @click="confirmRemoval">
+        {{ t('Remove') }}</button><button
+        type="button"
+        class="button subtle"
+        autofocus
+        @click="cancelRemoval"
+      >
         {{ t('Cancel') }}
       </button>
     </footer>

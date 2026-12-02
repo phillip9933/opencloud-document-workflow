@@ -20,10 +20,15 @@ function split(value: string) {
 <template>
   <details class="definition-card" :open="open">
     <summary @click.prevent="emit('toggle')">
-      <span class="definition-title">{{ field.label || field.id }}</span
-      ><span class="definition-summary">{{
-        t(({ text: 'Text', number: 'Number', date: 'Date', choice: 'Choice' } as const)[field.type])
-      }}</span
+      <span class="definition-title">{{ field.label || field.id }}</span><span
+        class="definition-summary"
+        >{{
+          t(
+            ({ text: 'Text', number: 'Number', date: 'Date', choice: 'Choice' } as const)[
+              field.type
+            ]
+          )
+        }}</span
       ><span class="usage-count" :aria-label="usageLabel" :title="usageLabel">{{
         usageCount
       }}</span>
