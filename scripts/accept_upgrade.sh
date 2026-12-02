@@ -37,6 +37,7 @@ companion=$project-companion-1
 docker exec -i "$companion" node --input-type=module <<'JS'
 import{DatabaseSync}from'node:sqlite';
 const d=new DatabaseSync('/state/workflow.sqlite3');
+d.exec('PRAGMA busy_timeout=5000');
 d.prepare('insert into preferences values(?,?)').run('synthetic-upgrade',JSON.stringify({processingMode:'review',marker:'SYN-UPGRADE'}));
 d.prepare('insert into decisions values(?,?,?,?,?,?)').run('synthetic-held-job','synthetic-upgrade',JSON.stringify({marker:'SYN-HELD'}),'held',null,new Date().toISOString());d.close();
 JS

@@ -6,7 +6,7 @@
     "component": {
       "type": "application",
       "name": "opencloud-document-workflow",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     "properties": [
       {
@@ -5913,14 +5913,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/cross-spawn@7.0.6",
+      "bom-ref": "pkg:npm/cross-spawn@7.1.0",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "version": "7.1.0",
+      "purl": "pkg:npm/cross-spawn@7.1.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2e106cd9b4ae4e34ead35218371a0d4e172da72515a4f8f97d69a2e1fe3dee82"
+          "content": "d52ca1a499ad77b112979897e31b7f225cffde5bba73eab925dddb8eecd33c30"
         }
       ],
       "properties": [
@@ -13297,40 +13297,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/ws@8.21.0",
+      "bom-ref": "pkg:npm/ws@8.23.0",
       "name": "ws",
-      "version": "8.21.0",
-      "purl": "pkg:npm/ws@8.21.0",
+      "version": "8.23.0",
+      "purl": "pkg:npm/ws@8.23.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "584ce6e7516587ba249dc910b0c04e2753f6b3f451fc3a5bc324f7735bdacc71"
-        }
-      ],
-      "properties": [
-        {
-          "name": "document-workflow:inventory-role",
-          "value": "development-or-host-shared-runtime"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "name": "MIT"
-          }
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/ws@8.22.0",
-      "name": "ws",
-      "version": "8.22.0",
-      "purl": "pkg:npm/ws@8.22.0",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "c1ef91ca04eb4754c011c5f0e7638b5078ff71104fada400c44ac761cf93e0b1"
+          "content": "3ae4c2b86b06d3d225f2630c12d6897ec9272d5a17fb8d3657f3df74661b47b2"
         }
       ],
       "properties": [
