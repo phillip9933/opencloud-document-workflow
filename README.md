@@ -2,11 +2,11 @@
 
 Document Workflow brings lightweight document management directly into OpenCloud, inspired by apps like Paperless-ngx and Papra. Organize your documents with searchable text, tags and custom fields, with optional AI assistance to suggest filenames, folders, and document details. Review suggestions before filing or automate the process from your chosen inbox without leaving OpenCloud.
 
-<a href="https://github.com/phillip9933/opencloud-document-workflow/releases/tag/v1.0.1"><img src="docs/badges/github-releases.svg" alt="Download Document Workflow 1.0.1 for OpenCloud 9 on Docker Compose" height="40"></a>
+<a href="https://github.com/phillip9933/opencloud-document-workflow/releases/latest"><img src="docs/badges/github-releases.svg" alt="Download Document Workflow for OpenCloud 9 on Docker Compose" height="40"></a>
 
 **Support:** [Buy me a coffee](https://buymeacoffee.com/phillip9933) · [GitHub Sponsors](https://github.com/sponsors/phillip9933)
 
-**1.0.2 candidate.** Targets OpenCloud 9 and Web SDK 8.2.1. It is an independent community app, not an official OpenCloud product.
+**1.0.2.** Targets OpenCloud 9 and Web SDK 8.2.1. It is an independent community app, not an official OpenCloud product.
 
 ## Features
 
