@@ -20120,7 +20120,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-pdfjs-dist@6.4.299
+pdfjs-dist@6.5.438
 Declared license: Apache-2.0
 Source: git+https://github.com/mozilla/pdf.js.git
 --- LICENSE ---
