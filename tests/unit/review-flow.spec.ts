@@ -138,16 +138,15 @@ it('files in one explicit action, recording approval before applying exactly onc
   await flushPromises()
   expect(request.mock.calls.some((c) => ['approve', 'apply'].includes(c[0]))).toBe(false)
   expect(w.text()).not.toContain('1 Check')
-  await w
-    .findAll('button')
-    .find((b) => b.text() === 'Accept')!
-    .trigger('click')
-  await flushPromises()
-  await vi.waitFor(() => expect(w.text()).toContain('Filed'))
+  const accept = w.findAll('button').find((button) => button.text() === 'Accept')!
+  await vi.waitFor(() => expect(accept.element.disabled).toBe(false))
+  await accept.trigger('click')
+  await vi.waitFor(() =>
+    expect(w.findAll('.pill').some((pill) => pill.text() === 'Filed')).toBe(true)
+  )
   expect(
     request.mock.calls.filter((c) => ['approve', 'apply'].includes(c[0])).map((c) => c[0])
   ).toEqual(['approve', 'apply'])
-  expect(w.text()).toContain('Filed')
   w.unmount()
 })
 it('keeps an edited filing plan when the reviewer visits another screen and returns', async () => {
