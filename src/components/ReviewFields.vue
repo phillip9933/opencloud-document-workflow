@@ -223,8 +223,7 @@ onBeforeUnmount(() => {
           {{ t('Fields changed elsewhere. Your draft is retained.') }}
         </p>
         <div v-for="field in data.schema.fields" :key="field.id" class="inline-field">
-          <label :for="`review-field-${field.id}`">{{ field.label }}</label
-          ><select
+          <label :for="`review-field-${field.id}`">{{ field.label }}</label><select
             v-if="field.type === 'choice'"
             :id="`review-field-${field.id}`"
             v-model="values[field.id]"
@@ -260,8 +259,11 @@ onBeforeUnmount(() => {
             :disabled="!dirty || saving || loading || stale || locked || data.pending.length > 0"
             @click="save"
           >
-            {{ t(saving ? 'Saving…' : 'Save fields') }}</button
-          ><button class="button subtle" :disabled="saving" @click="discard">
+            {{ t(saving ? 'Saving…' : 'Save fields') }}</button><button
+            class="button subtle"
+            :disabled="saving"
+            @click="discard"
+          >
             {{ t('Restore saved values') }}
           </button>
         </div>

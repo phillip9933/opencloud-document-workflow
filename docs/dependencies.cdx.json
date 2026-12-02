@@ -18,14 +18,14 @@
   "components": [
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-string-parser@7.29.11",
+      "bom-ref": "pkg:npm/@babel/helper-string-parser@7.29.15",
       "name": "@babel/helper-string-parser",
-      "version": "7.29.11",
-      "purl": "pkg:npm/@babel/helper-string-parser@7.29.11",
+      "version": "7.29.15",
+      "purl": "pkg:npm/@babel/helper-string-parser@7.29.15",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0234b3c69a740beb04bdcfa2781c6538fa4e30281ffab36566b1c140e9eb4c2e"
+          "content": "deb881c3aa8fb5605ee228a7a523ad483f0215e81fdb41dfb6eb08cfa3fda923"
         }
       ],
       "properties": [
@@ -122,14 +122,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/parser@7.29.11",
+      "bom-ref": "pkg:npm/@babel/parser@7.29.15",
       "name": "@babel/parser",
-      "version": "7.29.11",
-      "purl": "pkg:npm/@babel/parser@7.29.11",
+      "version": "7.29.15",
+      "purl": "pkg:npm/@babel/parser@7.29.15",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3948f957202d8563c5b4e342cc47a22ac32715a9ccb2d22a569ddd83c639b74d"
+          "content": "057089d8041f4127f40d9f5933e502aeddcbe829bf214e8eaf6857273e3ab2aa"
         }
       ],
       "properties": [
@@ -174,14 +174,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/types@7.29.11",
+      "bom-ref": "pkg:npm/@babel/types@7.29.15",
       "name": "@babel/types",
-      "version": "7.29.11",
-      "purl": "pkg:npm/@babel/types@7.29.11",
+      "version": "7.29.15",
+      "purl": "pkg:npm/@babel/types@7.29.15",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f95affd2cacde94b37022491e746d009118de3c104e8e002c83b46d17afacd19"
+          "content": "7064fac92853b1fb190e904b512f9d575207a15d6da080b07b5ac2acc964005f"
         }
       ],
       "properties": [
@@ -720,14 +720,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@eslint/config-array@0.23.5",
+      "bom-ref": "pkg:npm/@eslint/config-array@0.23.7",
       "name": "@eslint/config-array",
-      "version": "0.23.5",
-      "purl": "pkg:npm/@eslint/config-array@0.23.5",
+      "version": "0.23.7",
+      "purl": "pkg:npm/@eslint/config-array@0.23.7",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "865f769edb92c7eaf452c9cf0194a7f3c925636a5ab4be826510a518165a6473"
+          "content": "58171f33e51058c3f65b5ad188938d479eb94faa923f5d56f104daf4ce317d66"
         }
       ],
       "properties": [
@@ -1708,14 +1708,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@opencloud-eu/design-system@8.2.1",
+      "bom-ref": "pkg:npm/@opencloud-eu/design-system@8.3.0",
       "name": "@opencloud-eu/design-system",
-      "version": "8.2.1",
-      "purl": "pkg:npm/@opencloud-eu/design-system@8.2.1",
+      "version": "8.3.0",
+      "purl": "pkg:npm/@opencloud-eu/design-system@8.3.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "62d743071668326aef4b97d5b21b0152c690688052473d3e9833064603b1b357"
+          "content": "9ba8d03cd446c1b60d8d0227cb9e6339640ee1da814a6dfd32d98e4850c58b5a"
         }
       ],
       "properties": [
@@ -1734,14 +1734,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@opencloud-eu/extension-sdk@8.2.1",
+      "bom-ref": "pkg:npm/@opencloud-eu/extension-sdk@8.3.0",
       "name": "@opencloud-eu/extension-sdk",
-      "version": "8.2.1",
-      "purl": "pkg:npm/@opencloud-eu/extension-sdk@8.2.1",
+      "version": "8.3.0",
+      "purl": "pkg:npm/@opencloud-eu/extension-sdk@8.3.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "61379aab38347b6c31ab3fcc47b387944f3839197bb81fc3f7cc0e4f309c3d05"
+          "content": "e5782127073fdbb959337c48d53b999fa8e75e7407e4e035c18628bdc54cc2f6"
         }
       ],
       "properties": [
@@ -1760,14 +1760,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@opencloud-eu/tsconfig@8.2.1",
+      "bom-ref": "pkg:npm/@opencloud-eu/tsconfig@8.3.0",
       "name": "@opencloud-eu/tsconfig",
-      "version": "8.2.1",
-      "purl": "pkg:npm/@opencloud-eu/tsconfig@8.2.1",
+      "version": "8.3.0",
+      "purl": "pkg:npm/@opencloud-eu/tsconfig@8.3.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cb8424d75700910b74c74bc06e0d3cd09fe93ca95ac0e67636399a1036309faf"
+          "content": "252525437d2e0c9f886a9323e21fbba6d1c9e43fa5406851f778e847468cefa2"
         }
       ],
       "properties": [
@@ -1786,14 +1786,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@opencloud-eu/web-client@8.2.1",
+      "bom-ref": "pkg:npm/@opencloud-eu/web-client@8.3.0",
       "name": "@opencloud-eu/web-client",
-      "version": "8.2.1",
-      "purl": "pkg:npm/@opencloud-eu/web-client@8.2.1",
+      "version": "8.3.0",
+      "purl": "pkg:npm/@opencloud-eu/web-client@8.3.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a84060a4847851297e061c22098d2d1ae940d2b692d8b9a30b3a0011915d3bd7"
+          "content": "5df7de8860365586d270a6244a89d940482e5954ba4d70319d49c121329d3f5b"
         }
       ],
       "properties": [
@@ -1812,14 +1812,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@opencloud-eu/web-pkg@8.2.1",
+      "bom-ref": "pkg:npm/@opencloud-eu/web-pkg@8.3.0",
       "name": "@opencloud-eu/web-pkg",
-      "version": "8.2.1",
-      "purl": "pkg:npm/@opencloud-eu/web-pkg@8.2.1",
+      "version": "8.3.0",
+      "purl": "pkg:npm/@opencloud-eu/web-pkg@8.3.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "929022a0a49d5e9e3bc61fde36338be9e232d81c6b0aa474804a3a5c93940fae"
+          "content": "02cec9845f4c9f50bcbf10fbb232f8085436429997922bb17ba2b9bb7ff096bb"
         }
       ],
       "properties": [
@@ -1838,14 +1838,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@oxc-project/types@0.155.0",
+      "bom-ref": "pkg:npm/@oxc-project/types@0.160.0",
       "name": "@oxc-project/types",
-      "version": "0.155.0",
-      "purl": "pkg:npm/@oxc-project/types@0.155.0",
+      "version": "0.160.0",
+      "purl": "pkg:npm/@oxc-project/types@0.160.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f8710d5450c95d3b7a5994b467bde04c2ffa2804164047a43007996684aff70c"
+          "content": "60093bf2f64ad465d61a33c907361305f631acd5795cf931426d6394af21fb64"
         }
       ],
       "properties": [
@@ -1864,40 +1864,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@rolldown/binding-linux-x64-gnu@1.2.15",
+      "bom-ref": "pkg:npm/@rolldown/binding-linux-x64-gnu@1.3.4",
       "name": "@rolldown/binding-linux-x64-gnu",
-      "version": "1.2.15",
-      "purl": "pkg:npm/@rolldown/binding-linux-x64-gnu@1.2.15",
+      "version": "1.3.4",
+      "purl": "pkg:npm/@rolldown/binding-linux-x64-gnu@1.3.4",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0e773d8624b5dd8f9710f0944870491347162d55069414bb124876c3c0333db2"
-        }
-      ],
-      "properties": [
-        {
-          "name": "document-workflow:inventory-role",
-          "value": "development-or-host-shared-runtime"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "name": "MIT"
-          }
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/@rolldown/pluginutils@1.0.0-rc.2",
-      "name": "@rolldown/pluginutils",
-      "version": "1.0.0-rc.2",
-      "purl": "pkg:npm/@rolldown/pluginutils@1.0.0-rc.2",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "99e2cf56ea9acfb3403c43cf00e359776a6e6a7a8376deb65f99fe551693ff0d"
+          "content": "0327967d4d70ec750d7faea0f3382f69393c8bd97c890ad5b635f5535e2ea2fa"
         }
       ],
       "properties": [
@@ -3528,14 +3502,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@types/node@26.6.6",
+      "bom-ref": "pkg:npm/@types/node@26.6.11",
       "name": "@types/node",
-      "version": "26.6.6",
-      "purl": "pkg:npm/@types/node@26.6.6",
+      "version": "26.6.11",
+      "purl": "pkg:npm/@types/node@26.6.11",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2520fc33dc754e75d61e6e49c174b439244537c3f2cff1897432806156a054fd"
+          "content": "458b00e3e0f977b45a9167d4d8868ce3a58766ffe798f4168eb819486a293005"
         }
       ],
       "properties": [
@@ -3684,14 +3658,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/eslint-plugin@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/eslint-plugin@8.74.0",
       "name": "@typescript-eslint/eslint-plugin",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/eslint-plugin@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/eslint-plugin@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cdd6bf04c4700288397e3e4a688e547cbd80813bd91ce55f4577a700dfa33cc3"
+          "content": "87a4868cf95ae0ffd0a68f29d61c734dc03be25b85663a4b80eeb5586d64f6ad"
         }
       ],
       "properties": [
@@ -3710,14 +3684,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/parser@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/parser@8.74.0",
       "name": "@typescript-eslint/parser",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/parser@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/parser@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "907cec1852e62c251add0ab70dfa13d1434fc779bc9dacb310621f7b7243eb07"
+          "content": "a3529c9111eba3e0b5568b622a7107a22d9cd5a6d6f1360f6b8294f66541e529"
         }
       ],
       "properties": [
@@ -3736,14 +3710,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/project-service@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/project-service@8.74.0",
       "name": "@typescript-eslint/project-service",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/project-service@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/project-service@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8a2fc9ac84abf6433c8e74bc03ba7d0c4ab2d654a7596377d63e33b3eed9a60b"
+          "content": "e3d6c7dc0a75d48f3ac11099dbf682a15027dfe8b2a0971b7f3fd91cff658f1c"
         }
       ],
       "properties": [
@@ -3762,14 +3736,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/scope-manager@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/scope-manager@8.74.0",
       "name": "@typescript-eslint/scope-manager",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/scope-manager@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/scope-manager@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "399e75b7d67d86a03db067e98b43004b5a2e74e55a873419f1fd547d4dbeb61d"
+          "content": "15e429bddaa5061683b531d57cf76d05b68f9b384232a874ce05942a6d36cba4"
         }
       ],
       "properties": [
@@ -3788,14 +3762,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/tsconfig-utils@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/tsconfig-utils@8.74.0",
       "name": "@typescript-eslint/tsconfig-utils",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/tsconfig-utils@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/tsconfig-utils@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8b2e936e706dd13b6da686edd587bd8d6ae6fecf7c3b5eeeb70f71545c603032"
+          "content": "6c5ff7614aa24c3e8b9c1b0706195887c6dd5420661b23ba340ab229cac2fd91"
         }
       ],
       "properties": [
@@ -3814,14 +3788,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/type-utils@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/type-utils@8.74.0",
       "name": "@typescript-eslint/type-utils",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/type-utils@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/type-utils@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "384008f968bc4928391ca3b994cc894ac9e49ee6cff41251c11067df97c9f847"
+          "content": "09966a827fcb2b865b0298f21d5c54e38d978bdf577ebded8866954b45646157"
         }
       ],
       "properties": [
@@ -3840,14 +3814,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/types@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/types@8.74.0",
       "name": "@typescript-eslint/types",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/types@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/types@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "23542f72e68837d5a5a8dedcdaa65807d837bd335628e9ae529c03ff11ae34da"
+          "content": "043ec2f50c66477c1ae882f24e91120d945c603f0aa80a3c03ff939baa486d3f"
         }
       ],
       "properties": [
@@ -3866,14 +3840,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/typescript-estree@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/typescript-estree@8.74.0",
       "name": "@typescript-eslint/typescript-estree",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/typescript-estree@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/typescript-estree@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5104e1bb99c1ae0b2d72d5112d462c17e21235fa7595f2953ce2f92b6d9c21ad"
+          "content": "1414e9cdb9d59e97523d03a06e644a3b369f8ce371fcc50be381e195b1ecb785"
         }
       ],
       "properties": [
@@ -3892,14 +3866,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/utils@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/utils@8.74.0",
       "name": "@typescript-eslint/utils",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/utils@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/utils@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d3be55177dd699b579c1f8929c8f598cb67d9d7c9f9b7b19d01f5469d774f0e4"
+          "content": "e52d77a255539c5e0f8e598e4b0ce6f5db8b7d7e77771eb767ba8c6be61d763c"
         }
       ],
       "properties": [
@@ -3918,14 +3892,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@typescript-eslint/visitor-keys@8.72.1",
+      "bom-ref": "pkg:npm/@typescript-eslint/visitor-keys@8.74.0",
       "name": "@typescript-eslint/visitor-keys",
-      "version": "8.72.1",
-      "purl": "pkg:npm/@typescript-eslint/visitor-keys@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/@typescript-eslint/visitor-keys@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "72bc09385a84a1160da8c5891fda6ff7417cb9920c70c56590ea495db7d7069c"
+          "content": "d06b2956301758ba03b0f9ced779019120285c5965aa71dd605bd90c57e29838"
         }
       ],
       "properties": [
@@ -4178,14 +4152,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vitejs/plugin-vue@6.0.10",
+      "bom-ref": "pkg:npm/@vitejs/plugin-vue@6.0.11",
       "name": "@vitejs/plugin-vue",
-      "version": "6.0.10",
-      "purl": "pkg:npm/@vitejs/plugin-vue@6.0.10",
+      "version": "6.0.11",
+      "purl": "pkg:npm/@vitejs/plugin-vue@6.0.11",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a085b679424a98c0f5db01103728058c74f6858eb8bc96389a0741fbde81e528"
+          "content": "ab251d1ab38e68c967f34cf63b227a26b45a9c07cfd29190856eeef0f52618e3"
         }
       ],
       "properties": [
@@ -4204,40 +4178,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vitejs/plugin-vue@6.0.5",
-      "name": "@vitejs/plugin-vue",
-      "version": "6.0.5",
-      "purl": "pkg:npm/@vitejs/plugin-vue@6.0.5",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "474d1951402d2b1e5a849d39f0981d3bb3cb955e49f5f50049af7f8864acce37"
-        }
-      ],
-      "properties": [
-        {
-          "name": "document-workflow:inventory-role",
-          "value": "development-or-host-shared-runtime"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "name": "MIT"
-          }
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/@vitest/mocker@5.0.5",
+      "bom-ref": "pkg:npm/@vitest/mocker@5.1.2",
       "name": "@vitest/mocker",
-      "version": "5.0.5",
-      "purl": "pkg:npm/@vitest/mocker@5.0.5",
+      "version": "5.1.2",
+      "purl": "pkg:npm/@vitest/mocker@5.1.2",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "77c85c8d14a468662cb232f15fd816c8c92f15b9a3eb6ac2c560192367440896"
+          "content": "c56ef1a71ccfd0f2645e3684a3b6781255f656d42e889f7b7a571be358635053"
         }
       ],
       "properties": [
@@ -4256,14 +4204,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vitest/spy@5.0.5",
+      "bom-ref": "pkg:npm/@vitest/spy@5.1.2",
       "name": "@vitest/spy",
-      "version": "5.0.5",
-      "purl": "pkg:npm/@vitest/spy@5.0.5",
+      "version": "5.1.2",
+      "purl": "pkg:npm/@vitest/spy@5.1.2",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "495d981bcba94e26a649cf38bd96a24cdf7cdd2995920b3b9394284274edae9f"
+          "content": "200686b676a0872d17b9f1fb7b40483b46e4eabb6b26fd5165dded9698fa0c92"
         }
       ],
       "properties": [
@@ -4282,14 +4230,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@volar/language-core@2.4.28",
+      "bom-ref": "pkg:npm/@volar/language-core@2.4.30",
       "name": "@volar/language-core",
-      "version": "2.4.28",
-      "purl": "pkg:npm/@volar/language-core@2.4.28",
+      "version": "2.4.30",
+      "purl": "pkg:npm/@volar/language-core@2.4.30",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e5fc0a4599a91dbd2ffc18050f5a4d85f92c0a0b58964fdcff54ba2c1b83d23c"
+          "content": "f7c964094598b2d1b773196b1eb297616bdee1816184e338e181449c54cdeb67"
         }
       ],
       "properties": [
@@ -4308,14 +4256,40 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@volar/source-map@2.4.28",
+      "bom-ref": "pkg:npm/@volar/language-service@2.4.30",
+      "name": "@volar/language-service",
+      "version": "2.4.30",
+      "purl": "pkg:npm/@volar/language-service@2.4.30",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81cfb17b5a0753bc290da01af352f36b2fc1872cfdaa895ef13de07b2b9c3afa"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@volar/source-map@2.4.30",
       "name": "@volar/source-map",
-      "version": "2.4.28",
-      "purl": "pkg:npm/@volar/source-map@2.4.28",
+      "version": "2.4.30",
+      "purl": "pkg:npm/@volar/source-map@2.4.30",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cbf1bdb95679acd4519ef6299bf8396430c1a6ea69f4813402bdc0eefa43ed6c"
+          "content": "a4a04044674d5c75ee09214f87adad837c5893fa23fa7a11b65d88caefd1f82b"
         }
       ],
       "properties": [
@@ -4334,14 +4308,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@volar/typescript@2.4.28",
+      "bom-ref": "pkg:npm/@volar/typescript@2.4.30",
       "name": "@volar/typescript",
-      "version": "2.4.28",
-      "purl": "pkg:npm/@volar/typescript@2.4.28",
+      "version": "2.4.30",
+      "purl": "pkg:npm/@volar/typescript@2.4.30",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b7325a337e30f0f37873c038f21efa0d6eda7553e5985c6f679f590b023ff744"
+          "content": "56bbe815998d7032c72f0f60f11859495662bf48498e715ed83d62c5dd986c27"
         }
       ],
       "properties": [
@@ -4386,14 +4360,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/compiler-core@3.5.44",
+      "bom-ref": "pkg:npm/@vue/compiler-core@3.5.46",
       "name": "@vue/compiler-core",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/compiler-core@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/compiler-core@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "6acfc2ace205484f396baf1a122520d267d0d621476780cce1ef4e6d37cb2a47"
+          "content": "22690657ae9d9aa9b05259503be03d36ce43c3ae9d4e7e8912017b8d2a34e056"
         }
       ],
       "properties": [
@@ -4412,14 +4386,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/compiler-dom@3.5.44",
+      "bom-ref": "pkg:npm/@vue/compiler-dom@3.5.46",
       "name": "@vue/compiler-dom",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/compiler-dom@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/compiler-dom@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "497ca61820e335199b2efa44ed56b6a16eb2201b01cfd75fa2528932d2249184"
+          "content": "632c0116da2d4ae0b394a4723b01db9a287860f016eb2879d867c83c4732e34e"
         }
       ],
       "properties": [
@@ -4438,14 +4412,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/compiler-sfc@3.5.44",
+      "bom-ref": "pkg:npm/@vue/compiler-sfc@3.5.46",
       "name": "@vue/compiler-sfc",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/compiler-sfc@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/compiler-sfc@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "60251260a85f9da39a79738b445cbc4b6d2db6725a7c7dc004eb0420a773e312"
+          "content": "b84fc69372a862dcd7d777cd631b15e21cfefed631adaadc3bef75dd73ff4c1b"
         }
       ],
       "properties": [
@@ -4464,14 +4438,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/compiler-ssr@3.5.44",
+      "bom-ref": "pkg:npm/@vue/compiler-ssr@3.5.46",
       "name": "@vue/compiler-ssr",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/compiler-ssr@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/compiler-ssr@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "6f299f4f51404261be9b7a311bd5c60dbef84a33ad3bd6d8a67c9e96bdeeac54"
+          "content": "70ec63c039af10d95fedaff1ed26d64ac62b9a95f9a6db0739bd19d2aa4d4a5e"
         }
       ],
       "properties": [
@@ -4568,14 +4542,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/language-core@3.3.13",
+      "bom-ref": "pkg:npm/@vue/language-core@3.3.14",
       "name": "@vue/language-core",
-      "version": "3.3.13",
-      "purl": "pkg:npm/@vue/language-core@3.3.13",
+      "version": "3.3.14",
+      "purl": "pkg:npm/@vue/language-core@3.3.14",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ac0c3914a0ed7a89cdabec7a12d8d520ba7dc5918437e0bb350bb415f0165aff"
+          "content": "0d3d28c5e59e52a1a92dd90ffde69c5d03328ce4cb3b61937e9d93d3b4bb0ad0"
         }
       ],
       "properties": [
@@ -4594,14 +4568,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/reactivity@3.5.44",
+      "bom-ref": "pkg:npm/@vue/reactivity@3.5.46",
       "name": "@vue/reactivity",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/reactivity@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/reactivity@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "bd2bef5fd14b64973ff4afe3686b9a7da36ef5a92bc4801e95a02f84df4b156e"
+          "content": "328b13186b21798a10f0688ec12f63327e7e6addde6879af594cca61a1e207a8"
         }
       ],
       "properties": [
@@ -4620,14 +4594,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/runtime-core@3.5.44",
+      "bom-ref": "pkg:npm/@vue/runtime-core@3.5.46",
       "name": "@vue/runtime-core",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/runtime-core@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/runtime-core@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0f0e36296572ecb0d86237bd91f754afd2acf1ca3ade47175d4c973fb8782444"
+          "content": "360a9d025bfc735e4c09f24ea12f8ca89644a1d6bd844270c7013cfeed11a7e6"
         }
       ],
       "properties": [
@@ -4646,14 +4620,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/runtime-dom@3.5.44",
+      "bom-ref": "pkg:npm/@vue/runtime-dom@3.5.46",
       "name": "@vue/runtime-dom",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/runtime-dom@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/runtime-dom@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "fb407670fdbd5a3ef08f80b66a66718aaa971b333a381dad86d4c429720af2ab"
+          "content": "f06c812bd20b5530fb950b745763117b9cf766e834afab6333169e259de17b45"
         }
       ],
       "properties": [
@@ -4672,14 +4646,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/server-renderer@3.5.44",
+      "bom-ref": "pkg:npm/@vue/server-renderer@3.5.46",
       "name": "@vue/server-renderer",
-      "version": "3.5.44",
-      "purl": "pkg:npm/@vue/server-renderer@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/server-renderer@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c25d2418ee34e0f8fdbf4ff41f1f110e54b2997ff64cc2981375aed34340ba33"
+          "content": "ae93f1cb7544dc05048ea00fba9358c8ca63557ec4be897a86cf50aec1f433db"
         }
       ],
       "properties": [
@@ -4724,14 +4698,40 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@vue/test-utils@2.5.1",
-      "name": "@vue/test-utils",
-      "version": "2.5.1",
-      "purl": "pkg:npm/@vue/test-utils@2.5.1",
+      "bom-ref": "pkg:npm/@vue/shared@3.5.46",
+      "name": "@vue/shared",
+      "version": "3.5.46",
+      "purl": "pkg:npm/@vue/shared@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "1ab696c97bf2e57b9c37ad6918301fe7dba70425c831c73f2a9fc366c8357963"
+          "content": "35b689380f035eb36c8b5da9e3124f1525b606cecdd78d8172781ce75fa71960"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@vue/test-utils@2.6.0",
+      "name": "@vue/test-utils",
+      "version": "2.6.0",
+      "purl": "pkg:npm/@vue/test-utils@2.6.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fe807668937ff45a552e6e7412c61ddaa4710bca97ac00c8d720045b9bfb71e5"
         }
       ],
       "properties": [
@@ -5634,14 +5634,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/chokidar@5.0.0",
+      "bom-ref": "pkg:npm/chokidar@6.0.0",
       "name": "chokidar",
-      "version": "5.0.0",
-      "purl": "pkg:npm/chokidar@5.0.0",
+      "version": "6.0.0",
+      "purl": "pkg:npm/chokidar@6.0.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cb75ae8c3a8ac02e09efc5886a75a87256474ac8349ceea731ec389c03a70d96"
+          "content": "adcf00081320547923bce638807d377027f194ea2a795e261ae3d68a589c70c5"
         }
       ],
       "properties": [
@@ -5835,6 +5835,32 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/confbox@0.3.2",
+      "name": "confbox",
+      "version": "0.3.2",
+      "purl": "pkg:npm/confbox@0.3.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c04e899222228e8a832a0d869315a604077b61a44986b9fb4f5ad225fc8f402f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/config-chain@1.1.13",
       "name": "config-chain",
       "version": "1.1.13",
@@ -5991,14 +6017,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/csstype@3.2.3",
+      "bom-ref": "pkg:npm/csstype@3.2.4",
       "name": "csstype",
-      "version": "3.2.3",
-      "purl": "pkg:npm/csstype@3.2.3",
+      "version": "3.2.4",
+      "purl": "pkg:npm/csstype@3.2.4",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c818b74a9bc1556488b7ec2a65399224738f6619228f9a6491c5c02ca91f849e"
+          "content": "37cc471a78ee0c3605071d308b7f124632afd134bf053d01f6151a51f2b63eb6"
         }
       ],
       "properties": [
@@ -6615,14 +6641,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/eslint-plugin-vue@10.12.0",
+      "bom-ref": "pkg:npm/eslint-plugin-vue@10.12.1",
       "name": "eslint-plugin-vue",
-      "version": "10.12.0",
-      "purl": "pkg:npm/eslint-plugin-vue@10.12.0",
+      "version": "10.12.1",
+      "purl": "pkg:npm/eslint-plugin-vue@10.12.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a95b1471c0ee842d0cb36c1b4c014e2c99fd1cefd70c929e8a0ff836998adfe4"
+          "content": "ec0609e87f3c4d1e117ad06dbc575949bf7ac39b4abb2afcd2b0443ab28825a0"
         }
       ],
       "properties": [
@@ -6719,14 +6745,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/eslint@10.14.0",
+      "bom-ref": "pkg:npm/eslint@10.16.0",
       "name": "eslint",
-      "version": "10.14.0",
-      "purl": "pkg:npm/eslint@10.14.0",
+      "version": "10.16.0",
+      "purl": "pkg:npm/eslint@10.16.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a78ce8b6e726e4b1a9b6d776d77a28abee85e9fb3f40be9984e1b62f14c001db"
+          "content": "521f996459005b5a599d116c8067eccb86213dfdbb102510a4d0f8ccba5066da"
         }
       ],
       "properties": [
@@ -9085,6 +9111,32 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/local-pkg@2.0.0",
+      "name": "local-pkg",
+      "version": "2.0.0",
+      "purl": "pkg:npm/local-pkg@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51a3c6aa504eb1252deeaa4082d0e5e0c8c82b9cf114a22d030105f6b9c02301"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/locate-path@6.0.0",
       "name": "locate-path",
       "version": "6.0.0",
@@ -9847,6 +9899,32 @@
         {
           "alg": "SHA-256",
           "content": "7b3ab742bef547a29122fe41b55283014f7b65c325458290813955d35b04bb4f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/muggle-string@1.0.6",
+      "name": "muggle-string",
+      "version": "1.0.6",
+      "purl": "pkg:npm/muggle-string@1.0.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "851dd7e2200f03526f3028aeab62c2f82ad8a6991c30bac78bfd696cd86a5066"
         }
       ],
       "properties": [
@@ -10905,14 +10983,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/postcss@8.5.32",
+      "bom-ref": "pkg:npm/postcss@8.5.34",
       "name": "postcss",
-      "version": "8.5.32",
-      "purl": "pkg:npm/postcss@8.5.32",
+      "version": "8.5.34",
+      "purl": "pkg:npm/postcss@8.5.34",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cee36f32138d673439accf98ba0b09c7d3df79a12202f9ee16198d3e2671edf1"
+          "content": "1550e140aa3cdb1eec3cffb8fdf986138a93dc5a31180d0ee965e6831bd7b65e"
         }
       ],
       "properties": [
@@ -10983,14 +11061,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/prettier@3.9.10",
+      "bom-ref": "pkg:npm/prettier@3.10.1",
       "name": "prettier",
-      "version": "3.9.10",
-      "purl": "pkg:npm/prettier@3.9.10",
+      "version": "3.10.1",
+      "purl": "pkg:npm/prettier@3.10.1",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8cb38508278b3e618eb0fc3df5425c48db1f66202b58cfd430f84bb9dc6a9903"
+          "content": "cb9ae63b95680b2d1e3e513d5594d0cc680cce46770b8091c4609036d242f2ee"
         }
       ],
       "properties": [
@@ -11529,6 +11607,32 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/quansync@1.0.0",
+      "name": "quansync",
+      "version": "1.0.0",
+      "purl": "pkg:npm/quansync@1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd5c554f820722a15c57638179ce9143fbf91243ce58e016662d831e7e898a90"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/querystringify@2.2.0",
       "name": "querystringify",
       "version": "2.2.0",
@@ -11711,14 +11815,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/rolldown@1.2.15",
+      "bom-ref": "pkg:npm/rolldown@1.3.4",
       "name": "rolldown",
-      "version": "1.2.15",
-      "purl": "pkg:npm/rolldown@1.2.15",
+      "version": "1.3.4",
+      "purl": "pkg:npm/rolldown@1.3.4",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c7e56b94afb72aaffe463718e98a76330140a2737b4c79b19232b9a55a17b585"
+          "content": "c3f2b663f625b7a9c4da30884677f187ca0a6f61ea5f271e5a2c7cc60881b299"
         }
       ],
       "properties": [
@@ -12023,14 +12127,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/source-map-js@1.2.2",
+      "bom-ref": "pkg:npm/source-map-js@1.2.4",
       "name": "source-map-js",
-      "version": "1.2.2",
-      "purl": "pkg:npm/source-map-js@1.2.2",
+      "version": "1.2.4",
+      "purl": "pkg:npm/source-map-js@1.2.4",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9f1ea63b1661d0f6e5fcd50b625d86cddd77de870a0019b23262360987b487f5"
+          "content": "decbaa26202f63f4434edd1f03006a71301e6ad8aca242caa222ccd5a8a39fbf"
         }
       ],
       "properties": [
@@ -12179,6 +12283,32 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/tailwindcss@4.3.5",
+      "name": "tailwindcss",
+      "version": "4.3.5",
+      "purl": "pkg:npm/tailwindcss@4.3.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0bebd8cd02b53e6b7d24bacdec146bf9461f5491b61cb06dfb5cd69c8cadea90"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/tapable@2.3.3",
       "name": "tapable",
       "version": "2.3.3",
@@ -12205,14 +12335,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/tinybench@6.2.2",
+      "bom-ref": "pkg:npm/tinybench@6.2.5",
       "name": "tinybench",
-      "version": "6.2.2",
-      "purl": "pkg:npm/tinybench@6.2.2",
+      "version": "6.2.5",
+      "purl": "pkg:npm/tinybench@6.2.5",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "60f43b621422308631a36f54b07b340318adbac5cd150950dd752bb62cdf90b1"
+          "content": "24855200b3a1e18e48f191aa660bfd10af710adaca2de55227c84cef28311ce3"
         }
       ],
       "properties": [
@@ -12361,14 +12491,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/typescript-eslint@8.72.1",
+      "bom-ref": "pkg:npm/typescript-eslint@8.74.0",
       "name": "typescript-eslint",
-      "version": "8.72.1",
-      "purl": "pkg:npm/typescript-eslint@8.72.1",
+      "version": "8.74.0",
+      "purl": "pkg:npm/typescript-eslint@8.74.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f99f98b1b71a1dbaf1ba235efa336e4c5649e58e4514134829babe8c4bbe6be3"
+          "content": "01651f18db3f6ebf723b2bc4e352024f21ce3d9e4c4c43ca3d28ebee509c5cfb"
         }
       ],
       "properties": [
@@ -12725,14 +12855,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/vite@8.3.5",
+      "bom-ref": "pkg:npm/vite@8.4.0",
       "name": "vite",
-      "version": "8.3.5",
-      "purl": "pkg:npm/vite@8.3.5",
+      "version": "8.4.0",
+      "purl": "pkg:npm/vite@8.4.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c9586ac07b42763a8a7f6aac6b4a805d70f057bd8c67c43da81c0cc4e5da8293"
+          "content": "57e51381d1cabad7b056179f0bd4d87ad116e885d1ca899a3f8d512aacf83ecf"
         }
       ],
       "properties": [
@@ -12751,14 +12881,118 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/vitest@5.0.5",
+      "bom-ref": "pkg:npm/vitest@5.1.2",
       "name": "vitest",
-      "version": "5.0.5",
-      "purl": "pkg:npm/vitest@5.0.5",
+      "version": "5.1.2",
+      "purl": "pkg:npm/vitest@5.1.2",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d00333f3a13ed44fedc77184c8675bae45246534f06684d94cff5e4f8a9f7c10"
+          "content": "4ab798164ae44d6b02122c37d9b3b86a3ffb3dc8ab96dff7eb8df9db4d1162e5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vscode-jsonrpc@10.0.2",
+      "name": "vscode-jsonrpc",
+      "version": "10.0.2",
+      "purl": "pkg:npm/vscode-jsonrpc@10.0.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5af54f3bb7c4b3b9e4a229f810d7bc2ffcade6fcff08ab58752d897c67ef20fd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vscode-languageserver-protocol@3.18.7",
+      "name": "vscode-languageserver-protocol",
+      "version": "3.18.7",
+      "purl": "pkg:npm/vscode-languageserver-protocol@3.18.7",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef1c542802ce73f80f6ca77888f816b0cad794178d446b620452ac4591875b65"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vscode-languageserver-textdocument@1.0.16",
+      "name": "vscode-languageserver-textdocument",
+      "version": "1.0.16",
+      "purl": "pkg:npm/vscode-languageserver-textdocument@1.0.16",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cfa95044df91b4b741f04317dfc95dcdcc6e2db75adc062416919a70d6c9c93"
+        }
+      ],
+      "properties": [
+        {
+          "name": "document-workflow:inventory-role",
+          "value": "development-or-host-shared-runtime"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vscode-languageserver-types@3.18.6",
+      "name": "vscode-languageserver-types",
+      "version": "3.18.6",
+      "purl": "pkg:npm/vscode-languageserver-types@3.18.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4a6922ecad1d623b8959e8f32be2f98c062476301d338d5e0dec2c3c5abaa31"
         }
       ],
       "properties": [
@@ -12881,14 +13115,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/vue-inline-svg@4.0.1",
+      "bom-ref": "pkg:npm/vue-inline-svg@5.0.0",
       "name": "vue-inline-svg",
-      "version": "4.0.1",
-      "purl": "pkg:npm/vue-inline-svg@4.0.1",
+      "version": "5.0.0",
+      "purl": "pkg:npm/vue-inline-svg@5.0.0",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "bbcd6f9cb510f547648d24da74c4d02ed8423fd07c75fe6d0e1d7377ab5a8525"
+          "content": "90b935f0e832ac56ff52e88ae24fb5511678a86fd63030d89651e250f61dded0"
         }
       ],
       "properties": [
@@ -12907,14 +13141,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/vue-router@5.4.0",
+      "bom-ref": "pkg:npm/vue-router@5.5.3",
       "name": "vue-router",
-      "version": "5.4.0",
-      "purl": "pkg:npm/vue-router@5.4.0",
+      "version": "5.5.3",
+      "purl": "pkg:npm/vue-router@5.5.3",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "738107ee305f1c6bdb29c1622950ba100e6857bc6c4a745954bba55383fb5d67"
+          "content": "306a3276e06189085b84c0430ff39593cee2b5c85fd06dd8d500cdd6ea9a5fc9"
         }
       ],
       "properties": [
@@ -12959,14 +13193,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/vue-tsc@3.3.13",
+      "bom-ref": "pkg:npm/vue-tsc@3.3.14",
       "name": "vue-tsc",
-      "version": "3.3.13",
-      "purl": "pkg:npm/vue-tsc@3.3.13",
+      "version": "3.3.14",
+      "purl": "pkg:npm/vue-tsc@3.3.14",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "1dfd0d3841336062c2f1b6e2238ad9a83571066336daee01804ca4d2e571022f"
+          "content": "67735278837919c44599f777ecc70f11f5b8bebdb2a789dff41a525bcc67f99c"
         }
       ],
       "properties": [
@@ -13011,14 +13245,14 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/vue@3.5.44",
+      "bom-ref": "pkg:npm/vue@3.5.46",
       "name": "vue",
-      "version": "3.5.44",
-      "purl": "pkg:npm/vue@3.5.44",
+      "version": "3.5.46",
+      "purl": "pkg:npm/vue@3.5.46",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94139d37af28f8cd4bbfe2902d4e07fe920f786de8a0f35086aee1060243502e"
+          "content": "47c50ced20bc21e0b90f30546862582d40a1c7946daaddce3f5ca372ba500f39"
         }
       ],
       "properties": [

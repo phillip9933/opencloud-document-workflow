@@ -8,8 +8,7 @@ const locale = useLocale(),
 </script>
 <template>
   <section class="panel general-settings">
-    <label for="ui-language">{{ t('Language') }}</label
-    ><select
+    <label for="ui-language">{{ t('Language') }}</label><select
       id="ui-language"
       :value="locale.preference.value"
       @change="locale.set(($event.target as HTMLSelectElement).value)"

@@ -76,8 +76,7 @@ watch(
       <RouterLink
         :aria-current="!route.query.view || route.query.view === 'operations' ? 'page' : undefined"
         to="/document-workflow/activity"
-        >{{ t('Processing') }}</RouterLink
-      ><RouterLink
+        >{{ t('Processing') }}</RouterLink><RouterLink
         :aria-current="route.query.view === 'filing' ? 'page' : undefined"
         to="/document-workflow/activity?view=filing"
         >{{ t('Filing history') }}</RouterLink
@@ -92,8 +91,9 @@ watch(
     <section v-else-if="route.query.view === 'events'" class="panel activity-list">
       <p v-if="!events.length" class="empty-state">{{ t('No recorded activity') }}</p>
       <article v-for="event in events" :key="event.seq">
-        <time>{{ formatDate(event.created) }}</time
-        ><strong>{{ t(event.kind.replaceAll('_', ' ')) }}</strong>
+        <time>{{ formatDate(event.created) }}</time><strong>{{
+          t(event.kind.replaceAll('_', ' '))
+        }}</strong>
         <RecordedDetails
           v-if="event.job"
           label="Details"

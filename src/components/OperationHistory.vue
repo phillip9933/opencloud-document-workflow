@@ -204,8 +204,7 @@ async function finishArchive(item: any) {
         class="button"
         @click="retryHeld"
       >
-        {{ t('Retry held documents') }}</button
-      ><button
+        {{ t('Retry held documents') }}</button><button
         v-if="active.counts?.queued ?? active.items.some((i: any) => i.state === 'queued')"
         class="button"
         @click="resume"
@@ -218,8 +217,7 @@ async function finishArchive(item: any) {
           :disabled="cursors.length < 2"
           @click="open(active.id, cursors.slice(0, -1))"
         >
-          {{ t('Previous page') }}</button
-        ><button
+          {{ t('Previous page') }}</button><button
           class="button"
           :disabled="!active.nextCursor"
           @click="open(active.id, [...cursors, active.nextCursor])"
@@ -231,8 +229,7 @@ async function finishArchive(item: any) {
         <button class="document-link" @click="inspect(item)">
           {{
             item.input.path?.split('/').pop() || item.input.id?.slice(0, 12) || t('Document')
-          }}</button
-        ><span class="pill">{{ t(processingRecordStatus(item.state)) }}</span
+          }}</button><span class="pill">{{ t(processingRecordStatus(item.state)) }}</span
         ><ProcessingProgress v-if="active.kind === 'prepare'" :item="progress(item)" stage-only />
         <p v-if="item.result?.error || item.result?.detail">
           {{ t(item.result.error || item.result.detail) }}
@@ -242,8 +239,7 @@ async function finishArchive(item: any) {
           class="button"
           @click="verifyConversion(item)"
         >
-          {{ t('Verify conversion') }}</button
-        ><button
+          {{ t('Verify conversion') }}</button><button
           v-if="
             active.kind === 'convert' &&
             item.state === 'held' &&

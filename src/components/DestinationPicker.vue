@@ -145,8 +145,7 @@ function setAddingFolder(value: boolean) {
         {{ folder.path.split('/').pop() }}
       </button>
       <div v-if="addingFolder" class="new-folder">
-        <label for="destination-folder-name">{{ t('Folder name') }}</label
-        ><input
+        <label for="destination-folder-name">{{ t('Folder name') }}</label><input
           id="destination-folder-name"
           v-model="folderName"
           :disabled="loading || disabled"
@@ -164,8 +163,11 @@ function setAddingFolder(value: boolean) {
             :disabled="loading || disabled || !!error || !newFolderTarget"
             @click="chooseNew"
           >
-            {{ t('Use new folder') }}</button
-          ><button type="button" class="button subtle" @click="setAddingFolder(false)">
+            {{ t('Use new folder') }}</button><button
+            type="button"
+            class="button subtle"
+            @click="setAddingFolder(false)"
+          >
             {{ t('Cancel') }}
           </button>
         </div>
@@ -178,8 +180,7 @@ function setAddingFolder(value: boolean) {
           :disabled="loading || disabled || !!error"
           @click="setAddingFolder(true)"
         >
-          {{ t('New folder') }}</button
-        ><button
+          {{ t('New folder') }}</button><button
           type="button"
           class="button primary"
           :disabled="loading || disabled || !!error"

@@ -34,8 +34,7 @@ async function select(event: Event) {
 </script>
 <template>
   <section class="space-selector" :aria-label="t('Space')">
-    <label for="workspace-space">{{ t(props.label || 'Space') }}</label
-    ><select
+    <label for="workspace-space">{{ t(props.label || 'Space') }}</label><select
       id="workspace-space"
       :value="store.activeSpace.value || store.connection.value?.space || ''"
       :disabled="store.switchingSpace.value"

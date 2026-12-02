@@ -15,12 +15,13 @@ function split(value: string) {
 <template>
   <details class="definition-card" :open="open">
     <summary @click.prevent="emit('toggle')">
-      <span class="definition-title">{{ rule.tag || t('Tag') }}</span
-      ><span class="definition-summary">{{
-        rule.terms.length
-          ? t(rule.match === 'name' ? 'Name aliases' : 'Contains text')
-          : t('Manual selection')
-      }}</span
+      <span class="definition-title">{{ rule.tag || t('Tag') }}</span><span
+        class="definition-summary"
+        >{{
+          rule.terms.length
+            ? t(rule.match === 'name' ? 'Name aliases' : 'Contains text')
+            : t('Manual selection')
+        }}</span
       ><span class="usage-count" :aria-label="usageLabel" :title="usageLabel">{{ usageCount }}</span
       ><span v-if="rule.terms.length" class="definition-preview">{{ rule.terms.join(', ') }}</span>
     </summary>

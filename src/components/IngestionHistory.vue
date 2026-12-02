@@ -327,8 +327,11 @@ onBeforeUnmount(() => {
           :disabled="busy || (!enabled && paused && !bulk.waiting && !bulk.running)"
           @click="manage(paused ? 'resume' : 'pause')"
         >
-          {{ t(paused ? 'Resume' : 'Pause') }}</button
-        ><button class="button" :disabled="busy || !retryable" @click="manage('retry')">
+          {{ t(paused ? 'Resume' : 'Pause') }}</button><button
+          class="button"
+          :disabled="busy || !retryable"
+          @click="manage('retry')"
+        >
           {{ t('Retry all') }} <span v-if="retryable">({{ retryable }})</span></button
         ><button class="button subtle" :disabled="busy || !cancellable" @click="manage('cancel')">
           {{ t('Cancel all') }}
@@ -370,8 +373,7 @@ onBeforeUnmount(() => {
     <p v-if="message" role="status">{{ message }}</p>
     <p v-if="error" class="error" role="alert">{{ t(error) }}</p>
     <div v-if="selection.length" class="selection-actions">
-      <span>{{ t('{count} selected', { count: selection.length }) }}</span
-      ><button
+      <span>{{ t('{count} selected', { count: selection.length }) }}</span><button
         class="button"
         :disabled="busy || !selectedRetry.length"
         @click="manage('retry', true)"
@@ -446,8 +448,9 @@ onBeforeUnmount(() => {
                 class="document-link"
                 @click="open(item)"
               >
-                {{ item.path.split('/').pop() }}</button
-              ><span v-else>{{ item.path.split('/').pop() }}</span
+                {{ item.path.split('/').pop() }}</button><span v-else>{{
+                item.path.split('/').pop()
+              }}</span
               ><small class="source-folder">{{
                 item.path.split('/').slice(0, -1).join('/')
               }}</small>
@@ -469,8 +472,7 @@ onBeforeUnmount(() => {
             <td>
               <span v-if="item.historical">{{
                 t(processingStatus({ ...item, automatic: item.automation }))
-              }}</span
-              ><ProcessingProgress v-else :item="item" stage-only />
+              }}</span><ProcessingProgress v-else :item="item" stage-only />
             </td>
             <td>{{ item.attempts }}</td>
             <td>
@@ -481,8 +483,7 @@ onBeforeUnmount(() => {
                   :disabled="busy || sorting || (store.cloudProcessing.value && !cloudConsent)"
                   @click="reprocess(item)"
                 >
-                  {{ t('Reprocess') }}</button
-                ><button
+                  {{ t('Reprocess') }}</button><button
                   v-if="!item.historical && item.state === 'duplicate'"
                   class="button"
                   :disabled="busy || paused"

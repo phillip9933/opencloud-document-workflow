@@ -2,7 +2,7 @@ Third-party dependency license texts and source references.
 Generated from the locked installed packages; original terms apply.
 
 ========================================================================
-@babel/helper-string-parser@7.29.11
+@babel/helper-string-parser@7.29.15
 Declared license: MIT
 Source: https://github.com/babel/babel.git
 --- LICENSE ---
@@ -118,7 +118,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-@babel/parser@7.29.11
+@babel/parser@7.29.15
 Declared license: MIT
 Source: https://github.com/babel/babel.git
 --- LICENSE ---
@@ -170,7 +170,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@babel/types@7.29.11
+@babel/types@7.29.15
 Declared license: MIT
 Source: https://github.com/babel/babel.git
 --- LICENSE ---
@@ -756,7 +756,7 @@ SOFTWARE.
 
 
 ========================================================================
-@eslint/config-array@0.23.5
+@eslint/config-array@0.23.7
 Declared license: Apache-2.0
 Source: git+https://github.com/eslint/rewrite.git
 --- LICENSE ---
@@ -3427,7 +3427,7 @@ SOFTWARE.
 
 
 ========================================================================
-@opencloud-eu/design-system@8.2.1
+@opencloud-eu/design-system@8.3.0
 Declared license: AGPL-3.0
 Source: https://github.com/opencloud-eu/web
 --- LICENSE ---
@@ -4095,7 +4095,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 
 ========================================================================
-@opencloud-eu/extension-sdk@8.2.1
+@opencloud-eu/extension-sdk@8.3.0
 Declared license: AGPL-3.0
 Source: https://github.com/opencloud-eu/web
 --- LICENSE ---
@@ -4763,7 +4763,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 
 ========================================================================
-@opencloud-eu/tsconfig@8.2.1
+@opencloud-eu/tsconfig@8.3.0
 Declared license: AGPL-3.0
 Source: https://github.com/opencloud-eu/web
 --- LICENSE ---
@@ -5431,7 +5431,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 
 ========================================================================
-@opencloud-eu/web-client@8.2.1
+@opencloud-eu/web-client@8.3.0
 Declared license: AGPL-3.0
 Source: https://github.com/opencloud-eu/web
 --- LICENSE ---
@@ -6099,7 +6099,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 
 ========================================================================
-@opencloud-eu/web-pkg@8.2.1
+@opencloud-eu/web-pkg@8.3.0
 Declared license: AGPL-3.0
 Source: https://github.com/opencloud-eu/web
 --- LICENSE ---
@@ -6767,7 +6767,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 
 ========================================================================
-@oxc-project/types@0.155.0
+@oxc-project/types@0.160.0
 Declared license: MIT
 Source: git+https://github.com/oxc-project/oxc.git
 --- LICENSE ---
@@ -6796,42 +6796,10 @@ SOFTWARE.
 
 
 ========================================================================
-@rolldown/binding-linux-x64-gnu@1.2.15
+@rolldown/binding-linux-x64-gnu@1.3.4
 Declared license: MIT
 Source: git+https://github.com/rolldown/rolldown.git
 No top-level license text in distributed package; consult the source and declared license above.
-
-========================================================================
-@rolldown/pluginutils@1.0.0-rc.2
-Declared license: MIT
-Source: git+https://github.com/rolldown/rolldown.git
---- LICENSE ---
-MIT License
-
-Copyright (c) 2024-present VoidZero Inc. & Contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-end of terms and conditions
-
-The licenses of externally maintained libraries from which parts of the Software is derived are listed [here](https://github.com/rolldown/rolldown/blob/main/THIRD-PARTY-LICENSE).
-
 
 ========================================================================
 @rolldown/pluginutils@1.0.1
@@ -8571,7 +8539,7 @@ Source: https://github.com/DefinitelyTyped/DefinitelyTyped.git
 
 
 ========================================================================
-@types/node@26.6.6
+@types/node@26.6.11
 Declared license: MIT
 Source: https://github.com/DefinitelyTyped/DefinitelyTyped.git
 --- LICENSE ---
@@ -8739,7 +8707,7 @@ Source: https://github.com/DefinitelyTyped/DefinitelyTyped.git
 
 
 ========================================================================
-@typescript-eslint/eslint-plugin@8.72.1
+@typescript-eslint/eslint-plugin@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8767,7 +8735,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/parser@8.72.1
+@typescript-eslint/parser@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8795,7 +8763,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/project-service@8.72.1
+@typescript-eslint/project-service@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8823,7 +8791,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/scope-manager@8.72.1
+@typescript-eslint/scope-manager@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8851,7 +8819,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/tsconfig-utils@8.72.1
+@typescript-eslint/tsconfig-utils@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8879,7 +8847,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/type-utils@8.72.1
+@typescript-eslint/type-utils@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8907,7 +8875,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/types@8.72.1
+@typescript-eslint/types@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8935,7 +8903,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/typescript-estree@8.72.1
+@typescript-eslint/typescript-estree@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8963,7 +8931,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/utils@8.72.1
+@typescript-eslint/utils@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -8991,7 +8959,7 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/visitor-keys@8.72.1
+@typescript-eslint/visitor-keys@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -9951,7 +9919,7 @@ SOFTWARE.
 
 
 ========================================================================
-@vitejs/plugin-vue@6.0.10
+@vitejs/plugin-vue@6.0.11
 Declared license: MIT
 Source: git+https://github.com/vitejs/vite-plugin-vue.git
 --- LICENSE ---
@@ -9979,35 +9947,7 @@ SOFTWARE.
 
 
 ========================================================================
-@vitejs/plugin-vue@6.0.5
-Declared license: MIT
-Source: git+https://github.com/vitejs/vite-plugin-vue.git
---- LICENSE ---
-MIT License
-
-Copyright (c) 2019-present, Yuxi (Evan) You and Vite contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-========================================================================
-@vitest/mocker@5.0.5
+@vitest/mocker@5.1.2
 Declared license: MIT
 Source: git+https://github.com/vitest-dev/vitest.git
 --- LICENSE ---
@@ -10035,7 +9975,7 @@ SOFTWARE.
 
 
 ========================================================================
-@vitest/spy@5.0.5
+@vitest/spy@5.1.2
 Declared license: MIT
 Source: git+https://github.com/vitest-dev/vitest.git
 --- LICENSE ---
@@ -10063,7 +10003,7 @@ SOFTWARE.
 
 
 ========================================================================
-@volar/language-core@2.4.28
+@volar/language-core@2.4.30
 Declared license: MIT
 Source: https://github.com/volarjs/volar.js.git
 --- LICENSE ---
@@ -10091,7 +10031,7 @@ SOFTWARE.
 
 
 ========================================================================
-@volar/source-map@2.4.28
+@volar/language-service@2.4.30
 Declared license: MIT
 Source: https://github.com/volarjs/volar.js.git
 --- LICENSE ---
@@ -10119,7 +10059,35 @@ SOFTWARE.
 
 
 ========================================================================
-@volar/typescript@2.4.28
+@volar/source-map@2.4.30
+Declared license: MIT
+Source: https://github.com/volarjs/volar.js.git
+--- LICENSE ---
+MIT License
+
+Copyright (c) 2021-present Johnson Chu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+========================================================================
+@volar/typescript@2.4.30
 Declared license: MIT
 Source: https://github.com/volarjs/volar.js.git
 --- LICENSE ---
@@ -10175,7 +10143,7 @@ SOFTWARE.
 
 
 ========================================================================
-@vue/compiler-core@3.5.44
+@vue/compiler-core@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10203,7 +10171,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/compiler-dom@3.5.44
+@vue/compiler-dom@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10231,7 +10199,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/compiler-sfc@3.5.44
+@vue/compiler-sfc@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10259,7 +10227,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/compiler-ssr@3.5.44
+@vue/compiler-ssr@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10371,7 +10339,7 @@ SOFTWARE.
 
 
 ========================================================================
-@vue/language-core@3.3.13
+@vue/language-core@3.3.14
 Declared license: MIT
 Source: https://github.com/vuejs/language-tools.git
 --- LICENSE ---
@@ -10399,7 +10367,7 @@ SOFTWARE.
 
 
 ========================================================================
-@vue/reactivity@3.5.44
+@vue/reactivity@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10427,7 +10395,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/runtime-core@3.5.44
+@vue/runtime-core@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10455,7 +10423,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/runtime-dom@3.5.44
+@vue/runtime-dom@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10483,7 +10451,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/server-renderer@3.5.44
+@vue/server-renderer@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---
@@ -10539,7 +10507,35 @@ THE SOFTWARE.
 
 
 ========================================================================
-@vue/test-utils@2.5.1
+@vue/shared@3.5.46
+Declared license: MIT
+Source: git+https://github.com/vuejs/core.git
+--- LICENSE ---
+The MIT License (MIT)
+
+Copyright (c) 2018-present, Yuxi (Evan) You
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+========================================================================
+@vue/test-utils@2.6.0
 Declared license: MIT
 Source: git+https://github.com/vuejs/test-utils.git
 --- LICENSE ---
@@ -11443,7 +11439,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ========================================================================
-chokidar@5.0.0
+chokidar@6.0.0
 Declared license: MIT
 Source: git+https://github.com/paulmillr/chokidar.git
 --- LICENSE ---
@@ -11747,6 +11743,40 @@ copyright notices for these dependencies are available in
 
 
 ========================================================================
+confbox@0.3.2
+Declared license: MIT
+Source: unjs/confbox
+--- LICENSE ---
+MIT License
+
+Copyright (c) Pooya Parsa <pooya@pi0.io>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Third-Party Licenses
+
+This software includes bundled third-party dependencies. The licenses and
+copyright notices for these dependencies are available in
+`dist/THIRD-PARTY-LICENSES.md` within the distributed package.
+
+
+========================================================================
 config-chain@1.1.13
 Declared license: {'type': 'MIT', 'url': 'https://raw.githubusercontent.com/dominictarr/config-chain/master/LICENCE'}
 Source: https://github.com/dominictarr/config-chain.git
@@ -11920,7 +11950,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-csstype@3.2.3
+csstype@3.2.4
 Declared license: MIT
 Source: https://github.com/frenic/csstype
 --- LICENSE ---
@@ -13235,7 +13265,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-eslint-plugin-vue@10.12.0
+eslint-plugin-vue@10.12.1
 Declared license: MIT
 Source: git+https://github.com/vuejs/eslint-plugin-vue.git
 --- LICENSE ---
@@ -13708,7 +13738,7 @@ Source: https://github.com/eslint/js.git
 
 
 ========================================================================
-eslint@10.14.0
+eslint@10.16.0
 Declared license: MIT
 Source: eslint/eslint
 --- LICENSE ---
@@ -17950,6 +17980,34 @@ SOFTWARE.
 
 
 ========================================================================
+local-pkg@2.0.0
+Declared license: MIT
+Source: git+https://github.com/antfu-collective/local-pkg.git
+--- LICENSE ---
+MIT License
+
+Copyright (c) 2021 Anthony Fu <https://github.com/antfu>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+========================================================================
 locate-path@6.0.0
 Declared license: MIT
 Source: sindresorhus/locate-path
@@ -19063,6 +19121,34 @@ SOFTWARE.
 
 ========================================================================
 muggle-string@0.4.1
+Declared license: MIT
+Source: https://github.com/johnsoncodehk/muggle-string.git
+--- LICENSE ---
+MIT License
+
+Copyright (c) 2022-present Johnson Chu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+========================================================================
+muggle-string@1.0.6
 Declared license: MIT
 Source: https://github.com/johnsoncodehk/muggle-string.git
 --- LICENSE ---
@@ -20568,7 +20654,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-postcss@8.5.32
+postcss@8.5.34
 Declared license: MIT
 Source: postcss/postcss
 --- LICENSE ---
@@ -20676,7 +20762,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-prettier@3.9.10
+prettier@3.10.1
 Declared license: MIT
 Source: prettier/prettier
 --- LICENSE ---
@@ -21222,6 +21308,34 @@ SOFTWARE.
 
 
 ========================================================================
+quansync@1.0.0
+Declared license: MIT
+Source: git+https://github.com/quansync-dev/quansync.git
+--- LICENSE.md ---
+MIT License
+
+Copyright (c) 2025-PRESENT Anthony Fu <https://github.com/antfu> and Kevin Deng <https://github.com/sxzz>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+========================================================================
 querystringify@2.2.0
 Declared license: MIT
 Source: https://github.com/unshiftio/querystringify
@@ -21420,7 +21534,7 @@ Felix Geisendörfer (felix@debuggable.com)
 
 
 ========================================================================
-rolldown@1.2.15
+rolldown@1.3.4
 Declared license: MIT
 Source: git+https://github.com/rolldown/rolldown.git
 --- LICENSE ---
@@ -21723,7 +21837,7 @@ THE SOFTWARE.
 
 
 ========================================================================
-source-map-js@1.2.2
+source-map-js@1.2.4
 Declared license: BSD-3-Clause
 Source: 7rulnik/source-map-js
 --- LICENSE ---
@@ -21900,6 +22014,34 @@ SOFTWARE.
 
 
 ========================================================================
+tailwindcss@4.3.5
+Declared license: MIT
+Source: https://github.com/tailwindlabs/tailwindcss.git
+--- LICENSE ---
+MIT License
+
+Copyright (c) Tailwind Labs, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+========================================================================
 tapable@2.3.3
 Declared license: MIT
 Source: http://github.com/webpack/tapable.git
@@ -21934,7 +22076,7 @@ Source: https://www.npmjs.com/package/test-utils/v/0.1.0
 No top-level license text in distributed package; consult the source and declared license above.
 
 ========================================================================
-tinybench@6.2.2
+tinybench@6.2.5
 Declared license: MIT
 Source: tinylibs/tinybench
 --- LICENSE ---
@@ -22103,7 +22245,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-typescript-eslint@8.72.1
+typescript-eslint@8.74.0
 Declared license: MIT
 Source: https://github.com/typescript-eslint/typescript-eslint.git
 --- LICENSE ---
@@ -22533,7 +22675,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-vite@8.3.5
+vite@8.4.0
 Declared license: MIT
 Source: git+https://github.com/vitejs/vite.git
 --- LICENSE.md ---
@@ -22860,6 +23002,33 @@ Repository: https://github.com/cacjs/cac
 > The MIT License (MIT)
 > 
 > Copyright (c) EGOIST <0x142857@gmail.com> (https://github.com/egoist)
+> 
+> Permission is hereby granted, free of charge, to any person obtaining a copy
+> of this software and associated documentation files (the "Software"), to deal
+> in the Software without restriction, including without limitation the rights
+> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is
+> furnished to do so, subject to the following conditions:
+> 
+> The above copyright notice and this permission notice shall be included in
+> all copies or substantial portions of the Software.
+> 
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+> THE SOFTWARE.
+> 
+> ---
+> 
+> src/mri.ts is forked from mri (https://github.com/lukeed/mri),
+> distributed under the following license:
+> 
+> The MIT License (MIT)
+> 
+> Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
 > 
 > Permission is hereby granted, free of charge, to any person obtaining a copy
 > of this software and associated documentation files (the "Software"), to deal
@@ -24624,7 +24793,7 @@ Repository: https://github.com/sveltejs/zimmerframe
 
 
 ========================================================================
-vitest@5.0.5
+vitest@5.1.2
 Declared license: MIT
 Source: git+https://github.com/vitest-dev/vitest.git
 --- LICENSE.md ---
@@ -25118,7 +25287,7 @@ Repository: git+https://github.com/antfu-collective/local-pkg.git
 ## mime
 License: MIT
 By: Robert Kieffer
-Repository: https://github.com/broofa/mime
+Repository: git+https://github.com/broofa/mime.git
 
 > MIT License
 >
@@ -25624,6 +25793,78 @@ Repository: git+https://github.com/websockets/ws.git
 
 
 ========================================================================
+vscode-jsonrpc@10.0.2
+Declared license: MIT
+Source: https://github.com/Microsoft/vscode-languageserver-node.git
+--- License.txt ---
+Copyright (c) Microsoft Corporation
+
+All rights reserved.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+========================================================================
+vscode-languageserver-protocol@3.18.7
+Declared license: MIT
+Source: https://github.com/Microsoft/vscode-languageserver-node.git
+--- License.txt ---
+Copyright (c) Microsoft Corporation
+
+All rights reserved.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+========================================================================
+vscode-languageserver-textdocument@1.0.16
+Declared license: MIT
+Source: https://github.com/Microsoft/vscode-languageserver-node.git
+--- License.txt ---
+Copyright (c) Microsoft Corporation
+
+All rights reserved.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+========================================================================
+vscode-languageserver-types@3.18.6
+Declared license: MIT
+Source: https://github.com/Microsoft/vscode-languageserver-node.git
+--- License.txt ---
+Copyright (c) Microsoft Corporation
+
+All rights reserved.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+========================================================================
 vscode-uri@3.2.0
 Declared license: MIT
 Source: git+https://github.com/microsoft/vscode-uri.git
@@ -25723,7 +25964,7 @@ SOFTWARE.
 
 
 ========================================================================
-vue-inline-svg@4.0.1
+vue-inline-svg@5.0.0
 Declared license: MIT
 Source: https://github.com/shrpne/vue-inline-svg
 --- LICENSE ---
@@ -25751,7 +25992,7 @@ SOFTWARE.
 
 
 ========================================================================
-vue-router@5.4.0
+vue-router@5.5.3
 Declared license: MIT
 Source: git+https://github.com/vuejs/router.git
 --- LICENSE ---
@@ -25807,7 +26048,7 @@ SOFTWARE.
 
 
 ========================================================================
-vue-tsc@3.3.13
+vue-tsc@3.3.14
 Declared license: MIT
 Source: https://github.com/vuejs/language-tools.git
 --- LICENSE ---
@@ -25863,7 +26104,7 @@ SOFTWARE.
 
 
 ========================================================================
-vue@3.5.44
+vue@3.5.46
 Declared license: MIT
 Source: git+https://github.com/vuejs/core.git
 --- LICENSE ---

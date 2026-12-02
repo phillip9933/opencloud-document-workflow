@@ -37,8 +37,11 @@ const { t, formatDate } = useLocale()
         </p>
         <div class="action-buttons">
           <button class="button primary" :disabled="acceptDisabled" @click="emit('decide', 'file')">
-            {{ t(busy && !preparingFresh ? 'Saving…' : 'Accept') }}</button
-          ><button class="button subtle" :disabled="disabled" @click="emit('decide', 'reject')">
+            {{ t(busy && !preparingFresh ? 'Saving…' : 'Accept') }}</button><button
+            class="button subtle"
+            :disabled="disabled"
+            @click="emit('decide', 'reject')"
+          >
             {{ t('Reject') }}
           </button>
         </div></template

@@ -164,8 +164,11 @@ function chooseInboxFolder() {
             :disabled="!pickerPath || busy"
             @click="chooseInboxFolder"
           >
-            {{ t('Use this folder') }}</button
-          ><button type="button" class="button subtle" @click="pickerOpen = false">
+            {{ t('Use this folder') }}</button><button
+            type="button"
+            class="button subtle"
+            @click="pickerOpen = false"
+          >
             {{ t('Cancel') }}
           </button>
         </div>
@@ -206,8 +209,7 @@ function chooseInboxFolder() {
           </p>
           <div class="timing-grid">
             <div v-if="automatic" class="timing-field">
-              <label for="intake-check-interval">{{ t('Check every (seconds)') }}</label
-              ><input
+              <label for="intake-check-interval">{{ t('Check every (seconds)') }}</label><input
                 id="intake-check-interval"
                 v-model.number="configuration.intervalSeconds"
                 type="number"
@@ -216,8 +218,9 @@ function chooseInboxFolder() {
               />
             </div>
             <div class="timing-field">
-              <label for="intake-settle-time">{{ t('Upload settling time (seconds)') }}</label
-              ><input
+              <label for="intake-settle-time">{{
+                t('Upload settling time (seconds)')
+              }}</label><input
                 id="intake-settle-time"
                 v-model.number="configuration.settleSeconds"
                 type="number"

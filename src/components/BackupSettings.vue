@@ -260,8 +260,11 @@ function chooseBackupFolder() {
                 :disabled="!pickerPath"
                 @click="chooseBackupFolder"
               >
-                {{ t('Use this folder') }}</button
-              ><button type="button" class="button subtle" @click="pickerOpen = false">
+                {{ t('Use this folder') }}</button><button
+                type="button"
+                class="button subtle"
+                @click="pickerOpen = false"
+              >
                 {{ t('Cancel') }}
               </button>
             </div>

@@ -248,8 +248,9 @@ onBeforeUnmount(() => {
                 :disabled="!!opening || loading"
                 @click="open(document)"
               >
-                {{ document.path.split('/').pop() }}</button
-              ><small>{{ document.sender }} · {{ document.date }}</small>
+                {{ document.path.split('/').pop() }}</button><small
+                >{{ document.sender }} · {{ document.date }}</small
+              >
             </td>
             <td>
               <span class="filed-path">{{ document.path.split('/').slice(0, -1).join('/') }}</span>

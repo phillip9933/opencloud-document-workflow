@@ -23,8 +23,11 @@ onMounted(load)
     <h2>{{ t('Pending Trash moves') }}</h2>
     <p v-if="error" class="error">{{ t(error) }}</p>
     <article v-for="row in rows" :key="row.id">
-      <span>{{ row.path }}</span
-      ><DocumentTrashButton :path="row.path" :pending-id="row.id" @trashed="load" />
+      <span>{{ row.path }}</span><DocumentTrashButton
+        :path="row.path"
+        :pending-id="row.id"
+        @trashed="load"
+      />
     </article>
   </section>
 </template>

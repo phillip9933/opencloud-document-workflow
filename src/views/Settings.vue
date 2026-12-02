@@ -107,8 +107,7 @@ const section = computed(() =>
       <RouterLink
         :aria-current="['general', 'appearance'].includes(section) ? 'page' : undefined"
         to="/document-workflow/settings"
-        >{{ t('General') }}</RouterLink
-      ><RouterLink
+        >{{ t('General') }}</RouterLink><RouterLink
         :aria-current="section === 'folders' ? 'page' : undefined"
         to="/document-workflow/settings/folders"
         >{{ t('Folders') }}</RouterLink
@@ -146,8 +145,7 @@ const section = computed(() =>
         <summary>{{ t('AI models') }}</summary>
         <form class="model-settings" @submit.prevent="saveAI">
           <div class="model-body">
-            <label for="ai-provider">{{ t('Provider') }}</label
-            ><select
+            <label for="ai-provider">{{ t('Provider') }}</label><select
               id="ai-provider"
               :value="providerCustomizing ? 'custom' : providerPreset"
               @change="chooseProvider(($event.target as HTMLSelectElement).value)"
@@ -161,11 +159,11 @@ const section = computed(() =>
               v-if="providerCustomizing || Object.values(draft.tasks).includes('local')"
               class="provider-fields"
             >
-              <label for="local-endpoint">{{ t('Local endpoint') }}</label
-              ><input id="local-endpoint" v-model="draft.local.endpoint" type="url" /><label
-                for="local-model"
-                >{{ t('Local model') }}</label
-              >
+              <label for="local-endpoint">{{ t('Local endpoint') }}</label><input
+                id="local-endpoint"
+                v-model="draft.local.endpoint"
+                type="url"
+              /><label for="local-model">{{ t('Local model') }}</label>
               <div class="model-input">
                 <input id="local-model" v-model="draft.local.model" list="local-models" /><datalist
                   id="local-models"
@@ -180,10 +178,11 @@ const section = computed(() =>
               <p v-if="!capabilities.cloudEnabled" class="warning">
                 {{ t('Cloud provider is not configured') }}
               </p>
-              <label for="cloud-endpoint">{{ t('Cloud endpoint') }}</label
-              ><input id="cloud-endpoint" v-model="draft.cloud.endpoint" type="url" /><label
-                for="cloud-model"
-                >{{ t('Cloud model') }}</label
+              <label for="cloud-endpoint">{{ t('Cloud endpoint') }}</label><input
+                id="cloud-endpoint"
+                v-model="draft.cloud.endpoint"
+                type="url"
+              /><label for="cloud-model">{{ t('Cloud model') }}</label
               ><input id="cloud-model" v-model="draft.cloud.model" />
             </section>
             <section
