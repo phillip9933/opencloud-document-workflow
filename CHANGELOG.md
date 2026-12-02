@@ -4,7 +4,8 @@
 
 ### Security
 
-- The companion image requires patched Debian PAM and `libzstd1` packages. The build checks the installed versions.
+- The companion image requires patched Debian PAM, `libzstd1`, and `zlib1g` packages. The build checks the installed versions.
+- Update the locked `ws` and `cross-spawn` dependencies to security-patched versions.
 - CI removes checkout credentials before it runs project checks.
 
 ### Changed
