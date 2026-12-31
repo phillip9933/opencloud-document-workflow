@@ -53,7 +53,7 @@
   },
   "packageManager": "pnpm@11.25.0",
   "dependencies": {
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "pdfjs-dist": "6.5.438"
   },
   "releaseChannel": "stable",
